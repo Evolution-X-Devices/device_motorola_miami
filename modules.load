@@ -50,8 +50,6 @@ rbs_fod_mmi.ko
 aw862x.ko
 wl2868c.ko
 cci_intf.ko
-sensors_class.ko
-mmi_relay.ko
 touchscreen_mmi.ko
 goodix_brl_mmi.ko
 nfc_i2c.ko
